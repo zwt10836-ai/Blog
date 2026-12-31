@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #1c1c1c;
+  --ink-soft: #5c5c5c;
+  --paper: #fbfaf7;
+  --line: #e6e2da;
+  --accent: #b4432f;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+.prose-blog :where(h1, h2, h3) {
+  font-weight: 600;
+  letter-spacing: 0;
+  margin-top: 1.8rem;
+  margin-bottom: 0.9rem;
+}
+
+.prose-blog :where(p, li) {
+  line-height: 1.9;
+}
+
+.prose-blog pre {
+  background: #f4f1ea;
+  padding: 1rem 1.25rem;
+  overflow-x: auto;
+  border-left: 3px solid var(--accent);
+  margin: 1.4rem 0;
+}
+
+.prose-blog code {
+  font-family: Consolas, 'Courier New', monospace;
+  font-size: 0.9em;
+}
+
+.prose-blog img {
+  max-width: 100%;
+}

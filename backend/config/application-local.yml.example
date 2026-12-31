@@ -1,0 +1,11 @@
+# Copy this file to application-local.yml and fill in your own credentials.
+#   copy application-local.yml.example application-local.yml
+# application-local.yml is git-ignored, so the real password never lands in git.
+#
+# Activate it with:  mvn spring-boot:run -Dspring-boot.run.profiles=local
+# or just run start.cmd, which does this for you.
+spring:
+  datasource:
+    username: root
+    password: "your-mysql-password"
+    # url: jdbc:mysql://127.0.0.1:3306/blog_db?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false

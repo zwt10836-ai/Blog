@@ -1,0 +1,15 @@
+# Local secrets and machine-specific config
+backend/config/application-local.yml
+backend/config/application-*.yml
+!backend/config/application-local.yml.example
+
+# Runtime output
+.run/
+blog-data/
+*.log
+
+# OS / editor
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
