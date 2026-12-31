@@ -5,6 +5,6 @@ onMounted(() => auth.restore())
 
 <template>
   <div>
-    <NuxtLayout><slot /></NuxtLayout>
+    <NuxtLayout><NuxtPage /></NuxtLayout>
   </div>
 </template>
